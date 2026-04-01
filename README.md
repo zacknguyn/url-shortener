@@ -105,3 +105,9 @@ MONGODB_URL=mongodb://localhost:27017/url-shortener
 ## License
 
 MIT License - feel free to use this project for learning and development.
+
+## Things to notice
+
+I did use Copilot AI to mostly generate the UIs, but since it's not too smart with it, I would just cancel and redo them on my own. it is also responsible for the generation of ```README.md```. But everytime it generates something (for example: ```README.md```), I would be checking every lines to see if it's messing something up or not.
+
+P/S: This project was my application to a company's position of Web Dev Internship while enrolling in AWS Accelerator Program Internship, but afterwards, I decided to not submit the project due to self-beliefs lol.
